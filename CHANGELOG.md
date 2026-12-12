@@ -11,6 +11,92 @@ in docs/beta/next/ (see its README), which the release gathers under Next, so pu
 care about, with a **bold lead** where it has one: the app's update line names the version by those leads.
 -->
 
+## 0.18.15
+
+- **Earn your kit:** new riders start in the REPley Ride kit. Ride 50 km to open the Kit bag, with every everyday kit, club colours and your own design. Riders past 50 km have it already.
+- **Phones that fit:** typing in a box no longer zooms an iPhone in, so every screen stays the size of your phone.
+- **Sign-in and a fresh start:** a wrong code clears so you can type the next one, and a new account on a shared phone starts as a new rider.
+- **Your plan's preview at once:** the plan's slides show the moment you finish the questions, not after a blank screen.
+- **Beach Road's flats with depth:** blocks of flats now have a concrete edge at each floor, a capped parapet and plant on their flat roofs, and the towers have separate glass balconies instead of flat timber bands. On High and Ultra.
+- **Benches you would sit on:** the footpath benches are now hardwood slats with rounded edges on cast charcoal frames with curled arms, in place of thin black bars. On High and Ultra.
+- **Signs with backs:** give-way and stop plates now have channel rails across their backs and bolted clamps on the post, so they look finished from behind too.
+- **No more trees in the road:** street trees, yard trees, park trees and roadside gums now stay off every side street, car park and footpath, not only the road you ride.
+- The chill forest's tall mountain ash are the new trees on High and Ultra: photographed cream bark over a dark stringy base, with proper crowns, where they were pale poles under leaf cards.
+- Crowds look like crowds: twice as many different people (sixteen, a child among them), three deep at the turnarounds and lining both sides of Alpe d'Huez's Dutch corner, cheering in their own time with waves, fist pumps and hands on hips, never next to their own twin, and raised arms no longer stretch into fins.
+- Back-yard fences along the streets are now real fences: grey lapped palings on a plinth with posts, a capping rail and the rails on one side, or ribbed Colorbond with its top channel, instead of flat dark walls.
+- Shrubs grow along the inside of the lot fences, some showing over the top.
+- Front gardens are planted properly: mulched beds with shrubs, flowering bushes and strappy lomandra and agapanthus clumps, and houses and flats that only had bare lawn facing the road now have a garden bed along the front.
+- **Parked cars that look like cars:** the hatches, sedans, SUVs, utes and vans along the streets now have real bodywork, wheels, lights and glass up close. Phones on Low keep the simpler cars.
+- **Team coaches with real bodywork:** the coaches at each turnaround now have a curved windscreen, mirrors and proper wheels, still in their team colours.
+- On Ultra the climbs' road edges are real gravel now: the seal crumbling into the stones at the tarmac, then crushed rock going to earth at a ragged edge, where a stretched painted strip ran either side; and the summit turnarounds carry the same gravel edge round the loop instead of a concrete footpath.
+- The kookaburras on the roadside posts are now modelled from a real bird: proper feathers, the white head and dark eye stripe, the blue on the wings and the barred rufous tail.
+- Main roads beside the ride, like Beaconsfield Parade's other side, now have the same detailed road surface and lane markings as the road you ride.
+- The tall mountain ash on the 1 in 20, Mount Donna Buang and Mount Buller are real trees now: smooth cream bark above a dark, stringy base and wispy gum-leaf crowns on proper limbs, standing out to a few hundred metres from the road, where they used to read as white poles with tufts on top.
+- Mountain slopes look more natural: rock outcrops on the Stelvio's meadows have crisp, ragged edges instead of soft grey smudges, distant rock faces show ledges and gullies, and slopes beside the road no longer carry dark or purple streaks from the aerial photos.
+- People sitting at cafés and the crowds further down the road look like people again: their distant versions were broken up into jagged shards.
+- **Log your coach's gym day on your phone:** Open it in REPley now shows REPley's logger inside the app, already signed in. Tap Back to Ride when you're done and your plan updates.
+- **Phones hold the right way round:** on a phone you ride on its side and set up upright, so the menus no longer squash into a sideways screen.
+- **Menus edge to edge:** the side menu now runs under the notch and the bars, with no grey strips around it.
+- **Gym days show REPley's pictures:** each exercise card has its 3D animation, and following along plays it with a switch to the filmed video. A day's cover shows too, and YouTube and Vimeo videos open on their site.
+- **Log your coach's gym day without leaving the app:** Open it in REPley now shows REPley's logger in a REPley Ride window, already signed in. Your plan updates when you close it.
+- **Ride summary edge to edge:** in light mode the dark ride summary no longer has light strips down its sides on phones and wide screens.
+- **Street furniture with real detail:** bus stops are glass shelters with a lit poster and a stop sign, bike racks are stainless rails, and bins are slatted with a hood. Low and Medium keep the simple ones.
+- Side streets now meet with proper rounded corners: kerbs and footpaths curve round each corner instead of overlapping in a jagged join, and a footpath no longer runs across a side street's mouth.
+- The paving at each climb's turnaround now meets the road cleanly where the loop begins.
+- **Your next session, pictured:** the program strip on Workouts shows the session's picture, with Ride it or Log it to match Today.
+- **Log a gym day in REPley from Today:** Log it opens REPley's logger with every exercise video. A computer keeps Send to my phone beside it.
+- **Tidier gym days on iPhone:** exercise videos play in the page, not full screen, pictures fill their cards, and Log it and Done as planned match in height.
+- On Ultra the summit loops' islands are rough mountain grass now, where they were a bright mown lawn, and the team buses and TV truck park on gravel hardstand.
+- Road edges look like dirt and gravel now: grey crushed rock and patches of brown-grey earth going raggedly into the verge, where on Ultra they read as cream or caramel, and the ground just past the road is bare earth instead of a pale stripe.
+- The chill forest's gravel trail is grey-brown packed dirt and stones, where it was cream, and its sides go dark and raggedly into the leaf litter.
+- **Mount Buller's village as ski lodges:** its lodges are now rendered and stone under steep Colorbond with timber upper floors and balconies, not red-brick blocks. The Dandenongs get a chalet now and then among the weatherboard, Beach Road's brick flats get balconies and some modern houses a cedar-clad upper floor, and Alpine buildings lose the stone columns that stood up the middle of their walls.
+- French villages have their own street furniture on High and Ultra: a see-through bag in a hoop on a post for a bin, and benches of narrow green slats curving up into the back on dark cast frames, where they had the Melbourne green bins and timber benches.
+- **No more grey stair blocks on hillside buildings:** where a building's floor stands a storey above the street, as at the Stelvio's hotel in Gomagoi, its front door is now at street level in the stone base instead of up a tall stack of grey steps beside the road.
+- From the top of the Stelvio, the Lombardy side is no longer plain green: its valleys and peaks show their real colours from satellite pictures.
+- The Stelvio is photographed like the French climbs: its slopes show the real rock, scree, meadow and woods from South Tyrol's aerial photos, where it was one smooth green all the way to the top.
+- Summits above the treeline (the Stelvio, Galibier, Izoard, Ventoux and others) no longer have pine trees on their turning loop's island.
+- From the top of the Stelvio, the Swiss side is photographed too: the Umbrail and Val Müstair show their real slopes and woods, from Switzerland's own aerial photos.
+- Where the photos stop at a border, there is no longer a dark line along the edge.
+- **Ride your own route on your phone:** tap Ride your own route under Own, pick a GPX file from Files or your downloads, and it joins your courses with its own map.
+- **A tidier Where you ride:** the tabs fit on one line on a phone, and Surprise me is the dice beside the heading.
+- **Phone polish:** the tab bar and Ride now step aside while you type, the tab bar sits lower, and leaderboards ask your age instead of the year you were born.
+- **Clearer subscription card:** it shows whether you're active, on a free trial or ending, and where you pay.
+- **Your finish picture on every activity:** each ride in Activities shows the view you finished on, with your distance and time over it. Older rides show their course instead.
+- **A plan builder starring your rider:** each question shows your avatar on a road that follows your goal, with the plan building as you answer. Strength days show the exercises moving.
+- **Today before your first plan:** a Build your plan card with your rider, and study cards with a road picture each that you can swipe through on a phone.
+- **Smoother setup:** the trainer step shows which trainers work, a progress bar sits under each step, and Next stays on the bottom edge on phones.
+- **Welcome film on older iPhones:** a phone that can't play it shows the still picture instead of a black screen.
+- **Plan questions that fit a phone:** each goal has its own icon, two to a row, long questions read in a smaller size, and typing an answer no longer zooms the screen.
+- **A cleaner pay screen:** each plan shows what you pay, the yearly one shows what you save, and the small print sits quietly under the button. Today no longer shows a stray line under your session.
+- **St Kilda's start looks right:** side streets meet The Esplanade cleanly, the wall under The Esplanade has painted murals and a lattice railing, and the bay trail runs through without gaps.
+- **Lighter on memory on long phone rides:** busy worlds like Beach Road now take less of a phone's memory, and the screen is no longer resized as the app fine-tunes sharpness mid-ride.
+- **Steadier long rides on phones:** parked cars, roadside people, wildlife and the park's mountains use far less graphics memory on phones, so long rides close less often. They look the same.
+- **Smoother graphics on newer phones:** recent iPhones and Android phones now ride at a richer graphics setting under Auto. If a ride ever closes while loading, graphics drop a notch for next time and Today tells you.
+- **Busy areas load more reliably on phones:** Beach Road and other crowded worlds use far less memory and build without a long freeze, so a phone is much less likely to close partway through.
+- **Your strap stays found on iPhone:** when the app comes back to the front, an iPhone keeps looking for your heart-rate strap and cadence sensor instead of quietly giving up.
+- **Coasting fixed:** stop pedalling and you now slow to a coast. Some trainers stop sending power when you stop, and the app used to keep your last wattage.
+- **A quicker start on Android:** the app opens without waiting on Bluetooth, and Bluetooth is ready within seconds, on older Android phones too.
+- **Opens where you left off:** the app opens on Today in the sport you used last. Switch between Ride, Row and SkiErg from the menu.
+- **Route choices that clear the road:** on a phone, the choice at a junction is now a row of small chips that sits clear of the road.
+- **A tidier Beach Road:** the sea wall, the footbridge, side-street corners and divided roads now join up cleanly, with proper merge markings and matching asphalt.
+- **Fuller dry-hills climbs:** Willunga Hill and the other dry-hills climbs get richer paddocks, denser verges and a farm fence wherever there is no guardrail.
+- **Graphics stay put after you close the app mid-ride:** swiping REPley Ride away, or your phone closing it in the background, no longer lowers your graphics at the next launch.
+- **Gum trees that stay full as you pass:** a red gum beside the road no longer thins out and pops as it slides off to the side of the screen. Its leaves now face every way, so the crown looks just as full side-on as head-on, and the distant version matches it from every angle. Lemon gums, figs, planes, elms and mountain ash get the same fix.
+- **Graphics come back after a crash:** a world that closed the app rides a tier lower for a few rides, then returns to your setting. An app update starts fresh.
+- **Lighter Beach Road on phones:** the far suburbs and the long kerbs, footpaths and bay trail are now drawn only where you look, about an eighth fewer triangles each frame with the same picture.
+- **More memory to spare on phones:** climbs and busy worlds like Beach Road now let go of more of their ground and sky pictures once they are on screen, so a long ride has more room.
+- **The ride keeps going if a phone drops its graphics:** if your phone runs short and its graphics stop, the world now loads again a step lower while your ride carries on, instead of leaving a black screen. If that happens more than twice in one ride, the ride ends and is saved as usual.
+- **Beach Road takes less memory on phones:** the map data for Beach Road no longer keeps a second copy of itself in memory for the whole ride.
+- **More memory to spare on big phone rides:** busy worlds like Beach Road now build side streets, nearby road and buildings just before you reach them, not all at the start.
+- **More room on phones:** trees, road surfaces, the city's neon signs and the robot coaches' lettering use far less graphics memory on phones, so long rides close less often. They look the same.
+- **More room on the famous climbs:** phones riding the photographed climbs, such as Alpe d'Huez and Mont Ventoux, use about a fifth less graphics memory, so long rides close less often.
+- **Trees that ease into view:** riding a straight road, a tree or palm no longer jumps from its far shape to its close-up one. It blends over a few metres instead.
+- **No more rows popping up on the horizon:** distant gums on a phone, and the yachts' masts at the marina, now grow in gently as you ride towards them rather than appearing all at once.
+- **Graphics you pick are graphics you get:** swiping the app away no longer lowers a world's graphics, and a Graphics pick now applies to every world. iPhones show a memory warning under High and Ultra.
+- **Needs iOS 17 or later:** the iPhone app now needs iOS 17 or later, so the oldest iPhones, which run short of memory in the worlds, can no longer install it.
+- **Street trees that keep their crowns:** riding up to a red gum, lemon gum, fig, plane, elm or mountain ash, the leaves no longer change shape and size as the tree comes close. The distant version of each tree now has the same crown as the close one, so you can hardly see the swap.
+- **Phones recover lighter:** when a phone has to restart its graphics mid-ride, the old world is now let go of completely instead of staying in memory beside the new one.
+
 ## 0.18.14
 
 - **Arms and shoulders that look real:** riders' upper arms now hang cleanly from the shoulder instead of swelling into it, with a rounded deltoid, biceps and triceps. Jerseys catch the light like race lycra.
